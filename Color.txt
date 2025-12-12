@@ -1,5 +1,6 @@
 1. read
-2. magenta
-3. beige
+2. hello
+3. my name is
 4. sangwoo
-5. main change
+5. Blue
+6. Yellow
